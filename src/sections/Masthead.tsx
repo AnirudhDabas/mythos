@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion'
+import { ConstellationField } from '../components/ConstellationField'
 
 export function Masthead() {
   return (
@@ -6,15 +7,9 @@ export function Masthead() {
       id="top"
       className="relative flex min-h-svh flex-col items-center justify-center overflow-hidden bg-aegean px-6 text-center text-bone"
     >
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 opacity-[0.15]"
-        style={{
-          backgroundImage:
-            'radial-gradient(1px 1px at 20% 30%, #C9A54E 100%, transparent), radial-gradient(1px 1px at 70% 60%, #C9A54E 100%, transparent), radial-gradient(1.5px 1.5px at 40% 80%, #C9A54E 100%, transparent), radial-gradient(1px 1px at 85% 20%, #C9A54E 100%, transparent), radial-gradient(1.5px 1.5px at 60% 15%, #C9A54E 100%, transparent), radial-gradient(1px 1px at 10% 65%, #C9A54E 100%, transparent)',
-          backgroundSize: '100% 100%',
-        }}
-      />
+      <div aria-hidden="true" className="pointer-events-none absolute inset-0 opacity-70">
+        <ConstellationField />
+      </div>
 
       <motion.p
         initial={{ opacity: 0, y: 12 }}
