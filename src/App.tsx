@@ -12,6 +12,7 @@ import { CurseTree } from './features/CurseTree'
 import { TrojanWar } from './sections/TrojanWar'
 import { AchillesHero } from './sections/AchillesHero'
 import { AchillesChoice } from './features/AchillesChoice'
+import { Odyssey } from './sections/Odyssey'
 import { useLenis } from './hooks/useLenis'
 import { usePrefersReducedMotion } from './hooks/usePrefersReducedMotion'
 
@@ -35,6 +36,7 @@ function App() {
         <TrojanWar />
         <AchillesHero />
         <AchillesChoice />
+        <Odyssey />
       </main>
       <Footer />
     </>
