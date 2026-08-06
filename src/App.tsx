@@ -1,3 +1,5 @@
+import { useState } from 'react'
+import { AnimatePresence } from 'framer-motion'
 import { Nav } from './components/Nav'
 import { Footer } from './components/Footer'
 import { CustomCursor } from './components/CustomCursor'
@@ -16,17 +18,19 @@ import { Odyssey } from './sections/Odyssey'
 import { Heroes } from './sections/Heroes'
 import { Sources } from './sections/Sources'
 import { BeefWeb } from './features/BeefWeb'
+import { StudyMode } from './features/StudyMode'
 import { useLenis } from './hooks/useLenis'
 import { usePrefersReducedMotion } from './hooks/usePrefersReducedMotion'
 
 function App() {
   const reduced = usePrefersReducedMotion()
+  const [studyOpen, setStudyOpen] = useState(false)
   useLenis(!reduced)
 
   return (
     <>
       <CustomCursor />
-      <Nav onOpenStudy={() => {}} />
+      <Nav onOpenStudy={() => setStudyOpen(true)} />
       <main>
         <Masthead />
         <Prologue />
@@ -45,6 +49,7 @@ function App() {
         <BeefWeb />
       </main>
       <Footer />
+      <AnimatePresence>{studyOpen && <StudyMode onClose={() => setStudyOpen(false)} />}</AnimatePresence>
     </>
   )
 }
