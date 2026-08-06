@@ -14,6 +14,7 @@ import { AchillesHero } from './sections/AchillesHero'
 import { AchillesChoice } from './features/AchillesChoice'
 import { Odyssey } from './sections/Odyssey'
 import { Heroes } from './sections/Heroes'
+import { Sources } from './sections/Sources'
 import { useLenis } from './hooks/useLenis'
 import { usePrefersReducedMotion } from './hooks/usePrefersReducedMotion'
 
@@ -39,6 +40,7 @@ function App() {
         <AchillesChoice />
         <Odyssey />
         <Heroes />
+        <Sources />
       </main>
       <Footer />
     </>
