@@ -1,0 +1,124 @@
+@import "tailwindcss";
+@import "@fontsource-variable/fraunces";
+@import "@fontsource/spectral/400.css";
+@import "@fontsource/spectral/400-italic.css";
+@import "@fontsource/spectral/500.css";
+@import "@fontsource/spectral/600.css";
+@import "@fontsource/spectral/700.css";
+
+@theme {
+  /* marble, aegean, gold, ink */
+  --color-bone: #f4f1ea;
+  --color-bone-dim: #e9e4d8;
+  --color-aegean: #0e1a24;
+  --color-aegean-light: #172735;
+  --color-oxblood: #9e3b2e;
+  --color-gold: #c9a54e;
+  --color-gold-bright: #e0c27a;
+  --color-sage: #7c8863;
+  --color-ink: #08120f;
+
+  --font-display: "Fraunces Variable", "Fraunces", ui-serif, Georgia, serif;
+  --font-body: "Spectral", ui-serif, Georgia, serif;
+
+  --ease-marble: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-settle: cubic-bezier(0.16, 1, 0.3, 1);
+
+  --breakpoint-xs: 30rem;
+}
+
+@custom-variant hover-fine (@media (hover: hover) and (pointer: fine));
+
+html {
+  scroll-behavior: auto;
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  background: var(--color-bone);
+  color: var(--color-aegean);
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: var(--color-gold);
+  color: var(--color-aegean);
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-weight: 480;
+  letter-spacing: -0.01em;
+  line-height: 1.05;
+}
+
+a {
+  color: inherit;
+}
+
+/* small-caps inscription label, used for section eyebrows */
+.label-carved {
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  letter-spacing: 0.28em;
+  font-size: 0.72rem;
+  font-weight: 500;
+}
+
+.gold-underline {
+  position: relative;
+  text-decoration: none;
+}
+.gold-underline::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 100%;
+  bottom: -0.15em;
+  height: 1px;
+  background: var(--color-gold);
+  transition: right 0.5s var(--ease-marble);
+}
+.gold-underline:hover::after,
+.gold-underline:focus-visible::after {
+  right: 0;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 3px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .cursor-none-fine,
+  .cursor-none-fine * {
+    cursor: none;
+  }
+}
+
+.mythos-cursor-dot.mythos-cursor-hover {
+  width: 2.25rem;
+  height: 2.25rem;
+  background: transparent;
+  border: 1px solid var(--color-gold-bright);
+  box-shadow: 0 0 18px 2px rgba(201, 165, 78, 0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
