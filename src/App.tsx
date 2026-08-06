@@ -4,6 +4,7 @@ import { CustomCursor } from './components/CustomCursor'
 import { Masthead } from './sections/Masthead'
 import { Prologue } from './sections/Prologue'
 import { Theogony } from './sections/Theogony'
+import { Creation } from './sections/Creation'
 import { useLenis } from './hooks/useLenis'
 import { usePrefersReducedMotion } from './hooks/usePrefersReducedMotion'
 
@@ -19,6 +20,7 @@ function App() {
         <Masthead />
         <Prologue />
         <Theogony />
+        <Creation />
       </main>
       <Footer />
     </>
