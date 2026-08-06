@@ -5,6 +5,7 @@ import { Masthead } from './sections/Masthead'
 import { Prologue } from './sections/Prologue'
 import { Theogony } from './sections/Theogony'
 import { Creation } from './sections/Creation'
+import { Olympians } from './sections/Olympians'
 import { useLenis } from './hooks/useLenis'
 import { usePrefersReducedMotion } from './hooks/usePrefersReducedMotion'
 
@@ -21,6 +22,7 @@ function App() {
         <Prologue />
         <Theogony />
         <Creation />
+        <Olympians />
       </main>
       <Footer />
     </>
