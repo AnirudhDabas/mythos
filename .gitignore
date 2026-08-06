@@ -16,6 +16,9 @@ dist-ssr
 # raw art downloads before optimization, only the processed output ships
 art-src/
 
+# throwaway local QA scripts, not part of the shipped build
+scripts/_qa-*.mjs
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
