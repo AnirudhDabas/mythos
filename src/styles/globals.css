@@ -29,96 +29,107 @@
 
 @custom-variant hover-fine (@media (hover: hover) and (pointer: fine));
 
-html {
-  scroll-behavior: auto;
-  color-scheme: dark;
-}
+/*
+ * Tailwind puts its utilities in @layer utilities. Anything declared here
+ * without a layer counts as unlayered and would beat every utility class
+ * regardless of specificity, so all custom rules live inside @layer base
+ * or @layer components to keep utility overrides working as expected.
+ */
 
-body {
-  margin: 0;
-  background: var(--color-bone);
-  color: var(--color-aegean);
-  font-family: var(--font-body);
-  font-size: 1.0625rem;
-  line-height: 1.65;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  text-rendering: optimizeLegibility;
-  overflow-x: hidden;
-}
-
-::selection {
-  background: var(--color-gold);
-  color: var(--color-aegean);
-}
-
-h1, h2, h3, h4 {
-  font-family: var(--font-display);
-  font-weight: 480;
-  letter-spacing: -0.01em;
-  line-height: 1.05;
-}
-
-a {
-  color: inherit;
-}
-
-/* small-caps inscription label, used for section eyebrows */
-.label-carved {
-  font-family: var(--font-display);
-  text-transform: uppercase;
-  letter-spacing: 0.28em;
-  font-size: 0.72rem;
-  font-weight: 500;
-}
-
-.gold-underline {
-  position: relative;
-  text-decoration: none;
-}
-.gold-underline::after {
-  content: "";
-  position: absolute;
-  left: 0;
-  right: 100%;
-  bottom: -0.15em;
-  height: 1px;
-  background: var(--color-gold);
-  transition: right 0.5s var(--ease-marble);
-}
-.gold-underline:hover::after,
-.gold-underline:focus-visible::after {
-  right: 0;
-}
-
-:focus-visible {
-  outline: 2px solid var(--color-gold);
-  outline-offset: 3px;
-}
-
-@media (hover: hover) and (pointer: fine) {
-  .cursor-none-fine,
-  .cursor-none-fine * {
-    cursor: none;
-  }
-}
-
-.mythos-cursor-dot.mythos-cursor-hover {
-  width: 2.25rem;
-  height: 2.25rem;
-  background: transparent;
-  border: 1px solid var(--color-gold-bright);
-  box-shadow: 0 0 18px 2px rgba(201, 165, 78, 0.45);
-}
-
-@media (prefers-reduced-motion: reduce) {
+@layer base {
   html {
     scroll-behavior: auto;
+    color-scheme: dark;
   }
-  *, *::before, *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
-    scroll-behavior: auto !important;
+
+  body {
+    margin: 0;
+    background: var(--color-bone);
+    color: var(--color-aegean);
+    font-family: var(--font-body);
+    font-size: 1.0625rem;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background: var(--color-gold);
+    color: var(--color-aegean);
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    font-weight: 480;
+    letter-spacing: -0.01em;
+    line-height: 1.05;
+  }
+
+  a {
+    color: inherit;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 3px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer components {
+  /* small-caps inscription label, used for section eyebrows */
+  .label-carved {
+    font-family: var(--font-display);
+    text-transform: uppercase;
+    letter-spacing: 0.28em;
+    font-size: 0.72rem;
+    font-weight: 500;
+  }
+
+  .gold-underline {
+    position: relative;
+    text-decoration: none;
+  }
+  .gold-underline::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 100%;
+    bottom: -0.15em;
+    height: 1px;
+    background: var(--color-gold);
+    transition: right 0.5s var(--ease-marble);
+  }
+  .gold-underline:hover::after,
+  .gold-underline:focus-visible::after {
+    right: 0;
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .cursor-none-fine,
+    .cursor-none-fine * {
+      cursor: none;
+    }
+  }
+
+  .mythos-cursor-dot.mythos-cursor-hover {
+    width: 2.25rem;
+    height: 2.25rem;
+    background: transparent;
+    border: 1px solid var(--color-gold-bright);
+    box-shadow: 0 0 18px 2px rgba(201, 165, 78, 0.45);
   }
 }
