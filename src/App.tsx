@@ -3,6 +3,7 @@ import { Footer } from './components/Footer'
 import { CustomCursor } from './components/CustomCursor'
 import { Masthead } from './sections/Masthead'
 import { Prologue } from './sections/Prologue'
+import { Theogony } from './sections/Theogony'
 import { useLenis } from './hooks/useLenis'
 import { usePrefersReducedMotion } from './hooks/usePrefersReducedMotion'
 
@@ -17,6 +18,7 @@ function App() {
       <main>
         <Masthead />
         <Prologue />
+        <Theogony />
       </main>
       <Footer />
     </>
