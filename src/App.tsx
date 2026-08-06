@@ -2,6 +2,7 @@ import { Nav } from './components/Nav'
 import { Footer } from './components/Footer'
 import { CustomCursor } from './components/CustomCursor'
 import { Masthead } from './sections/Masthead'
+import { Prologue } from './sections/Prologue'
 import { useLenis } from './hooks/useLenis'
 import { usePrefersReducedMotion } from './hooks/usePrefersReducedMotion'
 
@@ -15,6 +16,7 @@ function App() {
       <Nav onOpenStudy={() => {}} />
       <main>
         <Masthead />
+        <Prologue />
       </main>
       <Footer />
     </>
