@@ -7,6 +7,8 @@ import { Theogony } from './sections/Theogony'
 import { Creation } from './sections/Creation'
 import { Olympians } from './sections/Olympians'
 import { Underworld } from './sections/Underworld'
+import { Sagas } from './sections/Sagas'
+import { CurseTree } from './features/CurseTree'
 import { useLenis } from './hooks/useLenis'
 import { usePrefersReducedMotion } from './hooks/usePrefersReducedMotion'
 
@@ -25,6 +27,8 @@ function App() {
         <Creation />
         <Olympians />
         <Underworld />
+        <Sagas />
+        <CurseTree />
       </main>
       <Footer />
     </>
