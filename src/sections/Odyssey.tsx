@@ -3,6 +3,8 @@ import { motion, AnimatePresence } from 'framer-motion'
 import { SectionLabel } from '../components/SectionLabel'
 import { ScrollReveal } from '../components/ScrollReveal'
 import { introParagraph, stops, closingParagraph } from '../content/odyssey'
+import { artworks } from '../content/artwork'
+import { ArtworkFrame } from '../components/ArtworkFrame'
 
 export function Odyssey() {
   const [activeIndex, setActiveIndex] = useState(0)
@@ -73,7 +75,11 @@ export function Odyssey() {
       </ScrollReveal>
 
       <ScrollReveal delay={0.1}>
-        <p className="mx-auto mt-20 max-w-2xl border-l-2 border-oxblood pl-6 text-center font-display text-xl leading-relaxed text-oxblood xs:text-2xl">
+        <ArtworkFrame art={artworks.odysseusSirens} className="mx-auto mt-20 max-w-lg" />
+      </ScrollReveal>
+
+      <ScrollReveal delay={0.15}>
+        <p className="mx-auto mt-16 max-w-2xl border-l-2 border-oxblood pl-6 text-center font-display text-xl leading-relaxed text-oxblood xs:text-2xl">
           {closingParagraph}
         </p>
       </ScrollReveal>

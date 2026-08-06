@@ -22,7 +22,7 @@ export const ages: Age[] = [
   },
   {
     name: 'Heroes',
-    metal: '—',
+    metal: '*',
     body: 'The odd one out. Hesiod breaks his own metal system here because he cannot skip this generation: demigods, the ones who fought at Thebes and at Troy. Better than the Bronze Age that came before them, and better than the age that came after. Some of them, when they died, were sent to live forever on the Isles of the Blessed instead of the ordinary underworld.',
   },
   {

@@ -3,6 +3,8 @@ import { GoldHairline } from '../components/GoldHairline'
 import { ScrollReveal, ScrollRevealGroup, RevealItem } from '../components/ScrollReveal'
 import { OlympianCard } from '../components/OlympianCard'
 import { zeus, olympians, hadesNote, seatNote } from '../content/olympians'
+import { artworks } from '../content/artwork'
+import { ArtworkFrame } from '../components/ArtworkFrame'
 
 export function Olympians() {
   return (
@@ -32,11 +34,16 @@ export function Olympians() {
           <p className="relative mt-2 label-carved text-bone/50">
             {zeus.roman} &middot; {zeus.epithet}
           </p>
-          <div className="relative mx-auto mt-8 max-w-2xl space-y-4 text-left text-base leading-relaxed text-bone/80 xs:text-lg">
-            {zeus.myth.map((p, i) => (
-              <p key={i}>{p}</p>
-            ))}
+
+          <div className="relative mx-auto mt-10 grid max-w-3xl gap-10 text-left md:grid-cols-[1fr_1.4fr] md:items-center">
+            <ArtworkFrame art={artworks.zeusOtricoli} className="mx-auto w-full max-w-[14rem] md:max-w-none" />
+            <div className="space-y-4 text-base leading-relaxed text-bone/80 xs:text-lg">
+              {zeus.myth.map((p, i) => (
+                <p key={i}>{p}</p>
+              ))}
+            </div>
           </div>
+
           <div className="relative mt-8 flex flex-wrap justify-center gap-2">
             {zeus.symbols.map((s) => (
               <span key={s} className="label-carved rounded-full border border-gold/30 px-3 py-1 text-gold-bright/80">
@@ -53,6 +60,15 @@ export function Olympians() {
             <OlympianCard god={god} />
           </RevealItem>
         ))}
+      </ScrollRevealGroup>
+
+      <ScrollRevealGroup className="mx-auto mt-24 grid max-w-5xl gap-10 sm:grid-cols-2" stagger={0.1}>
+        <RevealItem>
+          <ArtworkFrame art={artworks.apolloDaphne} />
+        </RevealItem>
+        <RevealItem>
+          <ArtworkFrame art={artworks.birthOfVenus} />
+        </RevealItem>
       </ScrollRevealGroup>
 
       <ScrollReveal delay={0.1}>

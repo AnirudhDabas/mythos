@@ -11,6 +11,8 @@ import {
   homerNote,
   characters,
 } from '../content/trojanWar'
+import { artworks } from '../content/artwork'
+import { ArtworkFrame } from '../components/ArtworkFrame'
 
 function Block({ eyebrow, title, paragraphs }: { eyebrow: string; title: string; paragraphs: string[] }) {
   return (
@@ -59,6 +61,10 @@ export function TrojanWar() {
           <p className="mt-4 text-sm leading-relaxed text-aegean/60">{homerNote}</p>
         </ScrollReveal>
       </div>
+
+      <ScrollReveal>
+        <ArtworkFrame art={artworks.achillesAjaxDice} className="mx-auto mt-24 max-w-xl" />
+      </ScrollReveal>
 
       <div className="mx-auto mt-24 max-w-5xl">
         <ScrollReveal>

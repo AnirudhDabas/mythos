@@ -2,6 +2,8 @@ import { SectionLabel } from '../components/SectionLabel'
 import { GoldHairline } from '../components/GoldHairline'
 import { ScrollReveal } from '../components/ScrollReveal'
 import { thebesParagraphs, atreusParagraphs, sagasIntro } from '../content/sagas'
+import { artworks } from '../content/artwork'
+import { ArtworkFrame } from '../components/ArtworkFrame'
 
 export function Sagas() {
   return (
@@ -34,18 +36,23 @@ export function Sagas() {
         <GoldHairline className="mx-auto my-24 max-w-3xl opacity-40" />
       </ScrollReveal>
 
-      <div className="mx-auto max-w-3xl">
-        <ScrollReveal>
-          <SectionLabel eyebrow="The Mycenaean saga" />
-          <h3 className="mt-4 font-display text-4xl xs:text-5xl">The House of Atreus</h3>
-        </ScrollReveal>
-        <div className="mt-8 space-y-5 text-lg leading-relaxed text-aegean/85">
-          {atreusParagraphs.map((p, i) => (
-            <ScrollReveal key={i} delay={0.04 * i}>
-              <p>{p}</p>
-            </ScrollReveal>
-          ))}
+      <div className="mx-auto grid max-w-5xl gap-10 lg:grid-cols-[3fr_2fr] lg:items-start">
+        <div>
+          <ScrollReveal>
+            <SectionLabel eyebrow="The Mycenaean saga" />
+            <h3 className="mt-4 font-display text-4xl xs:text-5xl">The House of Atreus</h3>
+          </ScrollReveal>
+          <div className="mt-8 space-y-5 text-lg leading-relaxed text-aegean/85">
+            {atreusParagraphs.map((p, i) => (
+              <ScrollReveal key={i} delay={0.04 * i}>
+                <p>{p}</p>
+              </ScrollReveal>
+            ))}
+          </div>
         </div>
+        <ScrollReveal delay={0.1}>
+          <ArtworkFrame art={artworks.clytemnestra} />
+        </ScrollReveal>
       </div>
     </section>
   )

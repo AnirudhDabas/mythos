@@ -4,6 +4,8 @@ import { SectionLabel } from '../components/SectionLabel'
 import { GoldHairline } from '../components/GoldHairline'
 import { ScrollReveal } from '../components/ScrollReveal'
 import { generations, themeParagraph, musesNote, nearEastParagraph } from '../content/theogony'
+import { artworks } from '../content/artwork'
+import { ArtworkFrame } from '../components/ArtworkFrame'
 import { usePrefersReducedMotion } from '../hooks/usePrefersReducedMotion'
 
 export function Theogony() {
@@ -116,6 +118,10 @@ export function Theogony() {
           ))}
         </div>
       </div>
+
+      <ScrollReveal>
+        <ArtworkFrame art={artworks.saturnDevouringSon} className="mx-auto mt-28 max-w-md" />
+      </ScrollReveal>
 
       <div className="mx-auto mt-28 max-w-2xl border-t border-bone/10 pt-16 text-center">
         <ScrollReveal>

@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { lazy, Suspense, useState } from 'react'
 import { AnimatePresence } from 'framer-motion'
 import { Nav } from './components/Nav'
 import { Footer } from './components/Footer'
@@ -18,9 +18,10 @@ import { Odyssey } from './sections/Odyssey'
 import { Heroes } from './sections/Heroes'
 import { Sources } from './sections/Sources'
 import { BeefWeb } from './features/BeefWeb'
-import { StudyMode } from './features/StudyMode'
 import { useLenis } from './hooks/useLenis'
 import { usePrefersReducedMotion } from './hooks/usePrefersReducedMotion'
+
+const StudyMode = lazy(() => import('./features/StudyMode').then((m) => ({ default: m.StudyMode })))
 
 function App() {
   const reduced = usePrefersReducedMotion()
@@ -49,7 +50,13 @@ function App() {
         <BeefWeb />
       </main>
       <Footer />
-      <AnimatePresence>{studyOpen && <StudyMode onClose={() => setStudyOpen(false)} />}</AnimatePresence>
+      <AnimatePresence>
+        {studyOpen && (
+          <Suspense fallback={null}>
+            <StudyMode onClose={() => setStudyOpen(false)} />
+          </Suspense>
+        )}
+      </AnimatePresence>
     </>
   )
 }

@@ -1,5 +1,9 @@
+import { lazy, Suspense } from 'react'
 import { motion } from 'framer-motion'
-import { ConstellationField } from '../components/ConstellationField'
+
+const ConstellationField = lazy(() =>
+  import('../components/ConstellationField').then((m) => ({ default: m.ConstellationField })),
+)
 
 export function Masthead() {
   return (
@@ -8,7 +12,9 @@ export function Masthead() {
       className="relative flex min-h-svh flex-col items-center justify-center overflow-hidden bg-aegean px-6 text-center text-bone"
     >
       <div aria-hidden="true" className="pointer-events-none absolute inset-0 opacity-70">
-        <ConstellationField />
+        <Suspense fallback={null}>
+          <ConstellationField />
+        </Suspense>
       </div>
 
       <motion.p

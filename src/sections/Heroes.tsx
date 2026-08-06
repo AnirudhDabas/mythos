@@ -2,6 +2,13 @@ import { SectionLabel } from '../components/SectionLabel'
 import { ScrollReveal, ScrollRevealGroup, RevealItem } from '../components/ScrollReveal'
 import { HeraclesLabours } from '../features/HeraclesLabours'
 import { heroes, heroesIntro } from '../content/heroes'
+import { artworks, type Artwork } from '../content/artwork'
+import { ArtworkFrame } from '../components/ArtworkFrame'
+
+const heroArt: Record<string, Artwork> = {
+  perseus: artworks.medusa,
+  theseus: artworks.bacchusAriadne,
+}
 
 export function Heroes() {
   return (
@@ -23,10 +30,13 @@ export function Heroes() {
               <h3 className="font-display text-4xl">{hero.name}</h3>
               <span className="label-carved text-oxblood/70">{hero.tag}</span>
             </div>
-            <div className="mt-6 max-w-3xl space-y-4 text-lg leading-relaxed text-aegean/85">
-              {hero.body.map((p, i) => (
-                <p key={i}>{p}</p>
-              ))}
+            <div className={`mt-6 grid gap-8 ${heroArt[hero.id] ? 'lg:grid-cols-[3fr_2fr] lg:items-start' : ''}`}>
+              <div className="max-w-3xl space-y-4 text-lg leading-relaxed text-aegean/85">
+                {hero.body.map((p, i) => (
+                  <p key={i}>{p}</p>
+                ))}
+              </div>
+              {heroArt[hero.id] && <ArtworkFrame art={heroArt[hero.id]} />}
             </div>
           </RevealItem>
         ))}

@@ -2,6 +2,8 @@ import { SectionLabel } from '../components/SectionLabel'
 import { GoldHairline } from '../components/GoldHairline'
 import { ScrollReveal, ScrollRevealGroup, RevealItem } from '../components/ScrollReveal'
 import { ages, prometheusParagraphs, pandoraParagraphs, throughLine } from '../content/creation'
+import { artworks } from '../content/artwork'
+import { ArtworkFrame } from '../components/ArtworkFrame'
 
 export function Creation() {
   return (
@@ -25,18 +27,23 @@ export function Creation() {
         </ScrollRevealGroup>
       </div>
 
-      <div className="mx-auto mt-28 max-w-3xl">
-        <ScrollReveal>
-          <SectionLabel eyebrow="The thief" />
-          <h3 className="mt-4 font-display text-4xl xs:text-5xl">Prometheus</h3>
-        </ScrollReveal>
-        <div className="mt-8 space-y-5 text-lg leading-relaxed text-aegean/85">
-          {prometheusParagraphs.map((p, i) => (
-            <ScrollReveal key={i} delay={0.05 * i}>
-              <p>{p}</p>
-            </ScrollReveal>
-          ))}
+      <div className="mx-auto mt-28 grid max-w-5xl gap-10 lg:grid-cols-[3fr_2fr] lg:items-start">
+        <div>
+          <ScrollReveal>
+            <SectionLabel eyebrow="The thief" />
+            <h3 className="mt-4 font-display text-4xl xs:text-5xl">Prometheus</h3>
+          </ScrollReveal>
+          <div className="mt-8 space-y-5 text-lg leading-relaxed text-aegean/85">
+            {prometheusParagraphs.map((p, i) => (
+              <ScrollReveal key={i} delay={0.05 * i}>
+                <p>{p}</p>
+              </ScrollReveal>
+            ))}
+          </div>
         </div>
+        <ScrollReveal delay={0.1}>
+          <ArtworkFrame art={artworks.prometheusBound} />
+        </ScrollReveal>
       </div>
 
       <ScrollReveal>

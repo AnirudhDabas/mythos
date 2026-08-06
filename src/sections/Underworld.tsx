@@ -9,6 +9,8 @@ import {
   platoParagraph,
   virgilParagraph,
 } from '../content/underworld'
+import { artworks } from '../content/artwork'
+import { ArtworkFrame } from '../components/ArtworkFrame'
 
 export function Underworld() {
   return (
@@ -40,6 +42,10 @@ export function Underworld() {
           </RevealItem>
         ))}
       </ScrollRevealGroup>
+
+      <ScrollReveal>
+        <ArtworkFrame art={artworks.rapeOfProserpine} className="relative mx-auto mt-28 max-w-lg" />
+      </ScrollReveal>
 
       <div className="relative mx-auto mt-28 max-w-3xl">
         <ScrollReveal>
