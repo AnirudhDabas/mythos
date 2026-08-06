@@ -13,6 +13,7 @@ import { TrojanWar } from './sections/TrojanWar'
 import { AchillesHero } from './sections/AchillesHero'
 import { AchillesChoice } from './features/AchillesChoice'
 import { Odyssey } from './sections/Odyssey'
+import { Heroes } from './sections/Heroes'
 import { useLenis } from './hooks/useLenis'
 import { usePrefersReducedMotion } from './hooks/usePrefersReducedMotion'
 
@@ -37,6 +38,7 @@ function App() {
         <AchillesHero />
         <AchillesChoice />
         <Odyssey />
+        <Heroes />
       </main>
       <Footer />
     </>
