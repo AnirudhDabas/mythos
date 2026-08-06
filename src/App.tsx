@@ -9,6 +9,9 @@ import { Olympians } from './sections/Olympians'
 import { Underworld } from './sections/Underworld'
 import { Sagas } from './sections/Sagas'
 import { CurseTree } from './features/CurseTree'
+import { TrojanWar } from './sections/TrojanWar'
+import { AchillesHero } from './sections/AchillesHero'
+import { AchillesChoice } from './features/AchillesChoice'
 import { useLenis } from './hooks/useLenis'
 import { usePrefersReducedMotion } from './hooks/usePrefersReducedMotion'
 
@@ -29,6 +32,9 @@ function App() {
         <Underworld />
         <Sagas />
         <CurseTree />
+        <TrojanWar />
+        <AchillesHero />
+        <AchillesChoice />
       </main>
       <Footer />
     </>
