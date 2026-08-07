@@ -2,7 +2,7 @@
 
 A hand built exhibition of Greek mythology. Twelve modules from an actual classical mythology syllabus, done as a real website instead of a slide deck.
 
-I love this material, especially Achilles and especially Zeus, and I was tired of every mythology site online looking like parchment clip art or reading like a Wikipedia summary. Somebody wrote these stories down twenty seven hundred years ago and they still hit exactly as hard as anything written this year. I wanted something that looked like a museum and sounded like a person who actually cares, not a professor reading off slides.
+I'm genuinely obsessed with this stuff, Achilles and Zeus most of all, and I was tired of every mythology site looking like parchment clip art or reading like a Wikipedia summary. Somebody wrote these stories down twenty seven hundred years ago and they still hit exactly as hard as anything written this year. I wanted something that looked like a museum and sounded like a person who actually cares, not a professor reading off slides.
 
 It's also just a real study resource, because I'm using it for that too. Every myth in here is accurate. The Olympians have flashcards, the Theogony succession has a speed recap, the theorists get a cheat sheet.
 
