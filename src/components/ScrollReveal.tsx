@@ -66,18 +66,17 @@ export function ScrollRevealGroup({
   )
 }
 
-export const revealItemVariants: Variants = {
-  hidden: { opacity: 0, y: 24 },
-  visible: {
-    opacity: 1,
-    y: 0,
-    transition: { duration: 0.9, ease: marbleEase },
-  },
-}
-
 export function RevealItem({ children, className }: { children: ReactNode; className?: string }) {
+  const variants: Variants = {
+    hidden: { opacity: 0, y: 24 },
+    visible: {
+      opacity: 1,
+      y: 0,
+      transition: { duration: 0.9, ease: marbleEase },
+    },
+  }
   return (
-    <motion.div className={className} variants={revealItemVariants}>
+    <motion.div className={className} variants={variants}>
       {children}
     </motion.div>
   )
