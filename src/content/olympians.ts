@@ -78,7 +78,7 @@ export const olympians: Olympian[] = [
     domain: 'The sun, music, prophecy, healing',
     symbols: ['Lyre', 'Laurel', 'Bow'],
     myth: [
-      'Born on Delos, the one floating island willing to host Leto when every other place refused out of fear of Hera. He grows up fast and claims Delphi almost immediately, killing the serpent Python that guarded it and setting up the oracle that Greek and Roman leaders would consult for the next thousand years.',
+      'Leto could not find anywhere willing to host her, every place terrified of Hera\'s temper, until one floating island named Delos finally said yes. Apollo grows up fast off that shaky start. He claims Delphi almost immediately, killing the serpent Python that guarded it and setting up the oracle that Greek and Roman leaders would keep consulting for the next thousand years.',
       'He is also, constantly, a cautionary tale about wanting things. He chases the nymph Daphne so relentlessly that she begs her river god father to save her, and he turns her into a laurel tree mid-sprint, close enough that Apollo still wears laurel leaves in her memory, having lost her permanently to his own persistence. He challenges the satyr Marsyas to a music contest, wins, and flays him alive for daring to compete. Beautiful and vicious are not opposites for Apollo. They are the same setting.',
     ],
   },
@@ -126,7 +126,7 @@ export const olympians: Olympian[] = [
     domain: 'Fire, metalwork, craft',
     symbols: ['Hammer', 'Anvil', 'Fire'],
     myth: [
-      'Born with a disability, and one or both of his parents could not stand looking at him for it. Some versions say Hera throws him off Olympus herself the moment she sees him. He survives the fall, is raised by sea nymphs, and grows up to become the single most skilled craftsman the gods have, better with his hands than any god who has full use of both legs.',
+      'One or both of his parents could not stand looking at him, disabled from birth in a family that worships physical perfection. Some versions say Hera throws him off Olympus herself the moment she sees him. He survives the fall, gets raised by sea nymphs, and grows up into the single most skilled craftsman the gods have, better with his hands than any god who has full use of both legs.',
       'He builds Zeus\'s thunderbolt, Hermes\'s winged sandals, Achilles\'s armor later in this exhibition, automatons of gold that walk and think to help him work. When Aphrodite, his own wife, cheats on him with Ares, he does not rage. He engineers. That net over the bed is not brute strength solving a problem. It is precision, the one advantage Olympus can never take away from him.',
     ],
   },
