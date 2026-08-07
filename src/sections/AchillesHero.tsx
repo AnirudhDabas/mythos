@@ -76,7 +76,7 @@ export function AchillesHero() {
       >
         Achilles
       </h2>
-      <p className="relative mt-8 max-w-xl text-lg text-bone/70 xs:text-xl">{heroLine}</p>
+      <p className="relative mt-8 max-w-xl font-display text-2xl text-bone/85 xs:text-3xl">{heroLine}</p>
       <p className="relative mx-auto mt-6 max-w-2xl text-base leading-relaxed text-bone/60">{heroParagraph}</p>
     </div>
   )

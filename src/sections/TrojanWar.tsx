@@ -14,7 +14,17 @@ import {
 import { artworks } from '../content/artwork'
 import { ArtworkFrame } from '../components/ArtworkFrame'
 
-function Block({ eyebrow, title, paragraphs }: { eyebrow: string; title: string; paragraphs: string[] }) {
+function Block({
+  eyebrow,
+  title,
+  paragraphs,
+  dropCap,
+}: {
+  eyebrow: string
+  title: string
+  paragraphs: string[]
+  dropCap?: boolean
+}) {
   return (
     <div className="mx-auto max-w-3xl">
       <ScrollReveal>
@@ -24,7 +34,7 @@ function Block({ eyebrow, title, paragraphs }: { eyebrow: string; title: string;
       <div className="mt-8 space-y-5 text-lg leading-relaxed text-aegean/85">
         {paragraphs.map((p, i) => (
           <ScrollReveal key={i} delay={0.04 * i}>
-            <p>{p}</p>
+            <p className={dropCap && i === 0 ? 'drop-cap' : undefined}>{p}</p>
           </ScrollReveal>
         ))}
       </div>
@@ -47,7 +57,7 @@ export function TrojanWar() {
       <div className="mt-20 space-y-24">
         <Block eyebrow="The bribe" title="The Judgment of Paris" paragraphs={judgmentParagraphs} />
         <GoldHairline className="mx-auto max-w-3xl opacity-40" />
-        <Block eyebrow="Book 1" title="The wrath of Achilles" paragraphs={wrathParagraphs} />
+        <Block eyebrow="Book 1" title="The wrath of Achilles" paragraphs={wrathParagraphs} dropCap />
         <Block eyebrow="The hinge" title="Patroclus" paragraphs={patroclusParagraphs} />
         <Block eyebrow="The defender" title="Hector" paragraphs={hectorParagraphs} />
         <GoldHairline className="mx-auto max-w-3xl opacity-40" />

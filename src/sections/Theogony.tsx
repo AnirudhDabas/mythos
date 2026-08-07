@@ -108,10 +108,14 @@ export function Theogony() {
                   )}
                   <div className="mt-6 space-y-4 text-base leading-relaxed text-bone/75">
                     {gen.body.map((p, pi) => (
-                      <p key={pi}>{p}</p>
+                      <p key={pi} className={i === 0 && pi === 0 ? 'drop-cap' : undefined}>
+                        {p}
+                      </p>
                     ))}
                   </div>
-                  <p className="mt-6 font-display text-xl text-gold-bright/80 italic">&ldquo;{gen.pullQuote}&rdquo;</p>
+                  <p className="pull-quote mt-8 text-2xl leading-snug text-gold-bright/85 italic xs:text-3xl">
+                    {gen.pullQuote}
+                  </p>
                 </ScrollReveal>
               </div>
             </div>

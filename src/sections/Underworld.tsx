@@ -55,7 +55,7 @@ export function Underworld() {
         <div className="mt-8 space-y-5 text-lg leading-relaxed text-bone/75">
           {orpheusParagraphs.map((p, i) => (
             <ScrollReveal key={i} delay={0.05 * i}>
-              <p>{p}</p>
+              <p className={i === 0 ? 'drop-cap' : undefined}>{p}</p>
             </ScrollReveal>
           ))}
         </div>

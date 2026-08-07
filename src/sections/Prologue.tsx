@@ -20,7 +20,7 @@ export function Prologue() {
         <div className="mt-10 space-y-6 font-body text-lg leading-relaxed text-aegean/85 md:text-xl">
           {openingParagraphs.map((p, i) => (
             <ScrollReveal key={i} delay={0.05 * i}>
-              <p>{p}</p>
+              <p className={i === 0 ? 'drop-cap' : undefined}>{p}</p>
             </ScrollReveal>
           ))}
         </div>
